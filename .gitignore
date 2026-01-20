@@ -1,0 +1,19 @@
+# Node.js dependencies
+**/node_modules/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment files
+**/.env
+
+# Dependency locks (optional if you want to commit them)
+**/package-lock.json
